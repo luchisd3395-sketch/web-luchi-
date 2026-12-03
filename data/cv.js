@@ -40,7 +40,7 @@ window.LSD_CV = {
     retrato: "assets/img/retrato-cv-estadio.jpg",
     /* Enlaces del encabezado. Los que estén vacíos no aparecen. */
     instagram: "https://instagram.com/luchisd11",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/luciano-santo-domingo",
     mail: "",
     telefono: "+54 9 2395 43-9825",
     /* El botón de WhatsApp: un número propio, o `true` para usar el de
@@ -60,7 +60,7 @@ window.LSD_CV = {
     { label: "Nacionalidad", valor: "Argentina 🇦🇷 e italiana 🇮🇹", nota: "Doble ciudadanía" },
     { label: "Formación",    valor: "Profesor de Educación Física", nota: "Instituto N.º 13 · Pehuajó" },
     { label: "Idiomas",      valor: "Español 🇪🇸 e inglés 🇬🇧",      nota: "" },
-    { label: "Contacto",     valor: "+54 9 2395 43-9825",          nota: "Instagram · @luchisd11" }
+    { label: "Contacto",     valor: "+54 9 2395 43-9825",          nota: "Instagram · @luchisd11 · LinkedIn" }
   ],
 
   /* --- Áreas de trabajo: los chips del bloque MÉTODO ---------
